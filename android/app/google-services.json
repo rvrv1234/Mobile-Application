@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "352048924934",
+    "firebase_url": "https://touristapp-6dffa-default-rtdb.firebaseio.com",
+    "project_id": "touristapp-6dffa",
+    "storage_bucket": "touristapp-6dffa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:352048924934:android:36382f34b39ec23d35f687",
+        "android_client_info": {
+          "package_name": "com.example.tourist_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5ov4ky6pCFVq-KfCZa1QW52nBuKyyTqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
